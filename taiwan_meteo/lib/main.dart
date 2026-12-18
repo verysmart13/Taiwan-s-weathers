@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'widgets/animated_bar_group.dart';
+import 'features/weather_explorer/app/weather_explorer_app.dart';
 
 void main() {
   runApp(const MainApp());
@@ -11,6 +11,6 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(home: Scaffold(body: AnimatedBarGroup()));
+    return const WeatherExplorerApp();
   }
 }

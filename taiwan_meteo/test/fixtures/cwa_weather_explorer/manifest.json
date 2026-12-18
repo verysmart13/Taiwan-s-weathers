@@ -1,0 +1,58 @@
+[
+  {
+    "dataset": "F-C0032-001",
+    "source": "https://opendata.cwa.gov.tw/webapi/datasetContent/F-C0032-001",
+    "landingPage": "https://opendata.cwa.gov.tw/dataset/all/F-C0032-001",
+    "retrievedDate": "2026-12-18",
+    "projection": "官方公開預覽原樣保存",
+    "sourceSha256": "34dd5311c6874c7d362cce88028f0f380f49b2c77492f9ccd6ad5d90d864d4e0"
+  },
+  {
+    "dataset": "O-A0003-001",
+    "source": "https://opendata.cwa.gov.tw/webapi/datasetContent/O-A0003-001",
+    "landingPage": "https://opendata.cwa.gov.tw/dataset/all/O-A0003-001",
+    "retrievedDate": "2026-12-18",
+    "projection": "官方公開預覽原樣保存",
+    "sourceSha256": "dff7aed1988bb7b09579fc04c7b99d570501119195d8632b0e50549b84a7b4fb"
+  },
+  {
+    "dataset": "W-C0033-001",
+    "source": "https://opendata.cwa.gov.tw/webapi/datasetContent/W-C0033-001",
+    "landingPage": "https://opendata.cwa.gov.tw/dataset/all/W-C0033-001",
+    "retrievedDate": "2026-12-18",
+    "projection": "官方公開預覽原樣保存",
+    "sourceSha256": "d21f2d02d7376733d7738482c45a7993e3d30ad9db7c6b2998714d57aaee2d89"
+  },
+  {
+    "dataset": "W-C0033-002",
+    "source": "https://opendata.cwa.gov.tw/webapi/datasetContent/W-C0033-002",
+    "landingPage": "https://opendata.cwa.gov.tw/dataset/all/W-C0033-002",
+    "retrievedDate": "2026-12-18",
+    "projection": "官方公開預覽原樣保存",
+    "sourceSha256": "b2b313df6c495d871340cf8cec3ac0bebb263789df8590a0d3c28f865e40852b"
+  },
+  {
+    "dataset": "E-A0015-001",
+    "source": "https://opendata.cwa.gov.tw/webapi/datasetContent/E-A0015-001",
+    "landingPage": "https://opendata.cwa.gov.tw/dataset/all/E-A0015-001",
+    "retrievedDate": "2026-12-18",
+    "projection": "測試投影：省略result.fields、各ShakingArea的EqStation清空；其餘欄位與數值不變",
+    "sourceSha256": "b28ef61e89623fb85fd30d178697fa24b8a710cbfda40230d5f21b0add080664"
+  },
+  {
+    "dataset": "C-B0024-001",
+    "source": "https://opendata.cwa.gov.tw/webapi/datasetContent/C-B0024-001",
+    "landingPage": "https://opendata.cwa.gov.tw/dataset/all/C-B0024-001",
+    "retrievedDate": "2026-12-18",
+    "projection": "測試投影：省略result.fields、stationObsTime僅留前3筆；daily原樣",
+    "sourceSha256": "317a46747eabc5ada29c78dd8eb3522287e88f6f04e3b2326d50d739b2aee298"
+  },
+  {
+    "dataset": "A-B0062-001",
+    "source": "https://opendata.cwa.gov.tw/webapi/datasetContent/A-B0062-001",
+    "landingPage": "https://opendata.cwa.gov.tw/dataset/all/A-B0062-001",
+    "retrievedDate": "2026-12-18",
+    "projection": "保留前兩個縣市及各前兩日，其餘欄位與數值不變；原始預覽為2025年，測試固定日期2025-01-01",
+    "sourceSha256": "f0254c955c817f49f8bc5c18db61fc98ecda8aac7d8e6d10d3b5509529b9e2bf"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "success": "true",
+  "result": {
+    "resource_id": "C-B0024-001"
+  },
+  "records": {
+    "location": [
+      {
+        "station": {
+          "StationID": "466881",
+          "StationName": "新北",
+          "StationNameEN": "New Taipei",
+          "StationAttribute": "署屬有人氣象站"
+        },
+        "stationObsTimes": {
+          "stationObsTime": [
+            {
+              "weatherElements": {
+                "AirPressure": "1017.1",
+                "AirTemperature": "18.5",
+                "RelativeHumidity": "94",
+                "WindSpeed": "1.6",
+                "WindDirection": "X,X",
+                "Precipitation": "0.0",
+                "SunshineDuration": "0.0"
+              },
+              "DateTime": "2026-12-17T01:00:00+08:00"
+            },
+            {
+              "weatherElements": {
+                "AirPressure": "1016.9",
+                "AirTemperature": "19.0",
+                "RelativeHumidity": "94",
+                "WindSpeed": "1.6",
+                "WindDirection": "X,X",
+                "Precipitation": "0.0",
+                "SunshineDuration": "0.0"
+              },
+              "DateTime": "2026-12-17T02:00:00+08:00"
+            },
+            {
+              "weatherElements": {
+                "AirPressure": "1016.8",
+                "AirTemperature": "18.7",
+                "RelativeHumidity": "95",
+                "WindSpeed": "0.4",
+                "WindDirection": "X,X",
+                "Precipitation": "T",
+                "SunshineDuration": "0.0"
+              },
+              "DateTime": "2026-12-17T03:00:00+08:00"
+            }
+          ]
+        },
+        "stationObsStatistics": {
+          "AirTemperature": {
+            "daily": [
+              {
+                "Date": "2026-12-17",
+                "Maximum": "21.1",
+                "Minimum": "18.1",
+                "Mean": "19.1"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

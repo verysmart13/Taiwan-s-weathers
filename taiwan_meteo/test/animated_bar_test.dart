@@ -1,13 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:taiwan_meteo/main.dart';
 import 'package:taiwan_meteo/widgets/animated_bar.dart';
+import 'package:taiwan_meteo/widgets/animated_bar_group.dart';
 
 void main() {
   testWidgets('bars animate independently within the available width', (
     tester,
   ) async {
-    await tester.pumpWidget(const MainApp());
+    // MainApp now hosts the weather explorer; the standalone bar group keeps
+    // its original behaviour and layout.
+    await tester.pumpWidget(
+      const MaterialApp(home: Scaffold(body: AnimatedBarGroup())),
+    );
     final bars = find.byType(AnimatedBar);
     expect(bars, findsNWidgets(4));
     List<double> widths() =>
