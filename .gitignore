@@ -1,0 +1,11 @@
+# .gitignore
+
+# Ignore markdown files for AI Agent
+
+Claude.md
+AGENTS.md
+
+# Ignore folder for AI Agent
+
+.agents/
+.codex/
