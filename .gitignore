@@ -9,3 +9,5 @@ AGENTS.md
 
 .agents/
 .codex/
+.claude/
+.spec/
